@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+phishing_dataset.csv
+train_data.csv
+test_data.csv
+phishguard_v2.pkl
+__pycache__/
+venv/

@@ -1,0 +1,21 @@
+{
+  "model": "Random Forest",
+  "validation_f1": {
+    "Logistic Regression": 0.7517560073937153,
+    "Random Forest": 0.7688580049373686,
+    "Gradient Boosting": 0.7672485453034081
+  },
+  "test": {
+    "accuracy": 0.838358458961474,
+    "precision_phishing": 0.9057566877776727,
+    "recall_phishing": 0.6246414602346806,
+    "f1_phishing": 0.7393803773293722,
+    "false_positive_rate": 0.0376937618147448,
+    "tn": 25453,
+    "fp": 997,
+    "fn": 5758,
+    "tp": 9582
+  },
+  "n_train": 177246,
+  "n_test": 41790
+}
